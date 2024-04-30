@@ -1,14 +1,6 @@
 This set of commands can be used to make a new signing key.  You should run this, and use the results in a new GitHub Environment, named "sign".
 
-At the end of the commands you'll get a line like this:
-
-```
-sec   rsa4096/45EC7566C0BE0016 2024-04-30 [SCEA]
-```
-
-The `45EC7566C0BE0016` (or whatever it is for you) should go into the variable named "KEY_ID".
-
-The contents of the file `public.pgp` should go into the variable named "PUBLIC_KEY".
+The contents of the file `public.pgp` should go into the variable named "PUBLIC_KEY".  This is not used by the workflow, but is good to have in a semi-convenient place.
 
 The contents of the file `private.pgp` should go into the **secret** named "PRIVATE_KEY".
 
